@@ -61,3 +61,5 @@ Released under the MIT License — see [`LICENSE`](LICENSE). Use, adapt, and red
 ## Author
 
 Chingunjav (CJ) Gankhuu — Information Security Engineer working in application security and vulnerability management. This guidance is shared as an individual professional contribution to the field — not associated with or endorsed by any employer.
+
+If you find this project helpful, please consider giving it a ⭐ and share with others!
