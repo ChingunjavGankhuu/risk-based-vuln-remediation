@@ -121,8 +121,3 @@ No employer systems, data, or code are used.
 - Exploit probability scores and known-exploited lists change over time; results reflect when they were checked.
 - Reachability analysis depends on the tools available in your environment.
 - This design does not replace professional judgment on risk acceptance.
-
-## Roadmap
-
-- **v1:** design document, deterministic scoring, ownership tiers, read-only lookups, draft writer, demo dataset
-- **v2:** open evaluation results, more tool connectors, improvements from outside feedback
