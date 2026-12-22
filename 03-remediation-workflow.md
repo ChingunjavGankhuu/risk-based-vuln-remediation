@@ -10,8 +10,8 @@ Detect → Validate → Attribute → Prioritize → Assign → Track → Confir
 
 1. **Detect.** A finding arrives from any source — a scanner, a runtime analysis tool, a pre-deployment review, a report.
 2. **Validate.** Confirm it is real and not a false positive; capture enough detail to act.
-3. **Attribute.** Connect it to the affected application/component and its owner (`02`).
-4. **Prioritize.** Assign a priority tier and target window (`01`).
+3. **Attribute.** Connect it to the affected application/component and its owner ([02](02-ownership-mapping.md)).
+4. **Prioritize.** Assign a priority tier and target window ([01](01-prioritization-rubric.md)).
 5. **Assign.** Create a work item for the accountable owner, carrying the context and the "why."
 6. **Track.** Keep the item visible and monitored until it moves; make status legible to owners and leadership.
 7. **Confirm.** Verify the fix actually resolves the finding (re-test / re-scan where possible).
@@ -20,7 +20,7 @@ Detect → Validate → Attribute → Prioritize → Assign → Track → Confir
 ## What "good" looks like
 
 - **Every open finding has a named owner and a target date.** No ownerless or dateless items.
-- **Priority is explained, not just asserted.** The owner can see *why* something is P1.
+- **Priority is explained, not just asserted.** The owner can see *why* something is Immediate.
 - **Status is shared.** Owners, security, and leadership work from one view of what's open, overdue, and closed.
 - **Closure is verified, not assumed.** A finding is closed when it's confirmed fixed, not when someone says they fixed it.
 - **Measurement drives improvement.** Track a small set of meaningful measures over time (see below).
