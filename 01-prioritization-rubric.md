@@ -65,8 +65,6 @@ For findings in your own code (SAST, DAST, or review findings with no CVE), conf
 
 "Any" means the condition doesn't decide the tier. A public exploit is not required for any tier, but known exploitation can still raise a finding: a reachable finding in CISA's KEV catalog is at least **High**. Then apply the impact modifiers. Attach your own remediation timelines to each tier, and apply them consistently.
 
-Then apply the impact modifiers. Attach your own remediation timelines to each tier, and apply them consistently.
-
 ## Risk acceptance
 
 Not everything must be fixed immediately. Lower-tier findings can be formally accepted with a documented rationale, any compensating controls, and a re-review date. You can record these by using the template [`vulnerability-triage-record-template.md`](vulnerability-triage-record-template.md).
