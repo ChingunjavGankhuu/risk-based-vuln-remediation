@@ -26,33 +26,34 @@ In practice, that means answering five questions for every significant finding:
 4. **Who owns the fix?** — identify the accountable team or individual, with a defined path when ownership is unclear.
 5. **Did it actually get fixed?** — assign, track, and confirm remediation or formal risk acceptance.
 
-The approach can be applied at two points in the software lifecycle: before release, reviewing software for weaknesses (see docs/04), and in operation, finding and remediating vulnerabilities in running systems (see docs/01 and /02).
+The approach can be applied at two points in the software lifecycle: before release, reviewing software for security weaknesses (see [04](04-pre-deployment-review-checklist.md)), and in operation, finding and remediating vulnerabilities in running systems (see [01](01-prioritization-rubric.md) and [02](02-ownership-mapping.md)).
 
 ## Repository contents
 
 | File | What it is |
 |------|------------|
 | [`01-prioritization-rubric.md`](01-prioritization-rubric.md) | Risk-based prioritization decision guide (adapt to your own risk factors and thresholds) |
-| [`02-ownership-mapping.md`](02-ownership-mapping.md) | Method for connecting findings to accountable owners (adapt to your org structure) |
-| [`03-remediation-workflow.md`](03-remediation-workflow.md) | Assigning, tracking, and closing findings (wire to your already-use tool) |
-| [`04-pre-deployment-review-checklist.md`](04-pre-deployment-review-checklist.md) | A pre-release application-security review checklist (fold into your pre-deploy) |
-| [`05-agentic-reference-design.md`](05-agentic-reference-design.md) | How an AI agent can carry out this approach safely, with people keeping the risk decisions.) |
+| [`02-ownership-mapping.md`](02-ownership-mapping.md) | Process for connecting vulnerabilities to accountable owners (adapt to your org structure) |
+| [`03-remediation-workflow.md`](03-remediation-workflow.md) | Assigning, tracking, and closing findings (wire to your existing tools) |
+| [`04-pre-deployment-review-checklist.md`](04-pre-deployment-review-checklist.md) | A pre-release application-security review checklist (fold into your pre-release) |
+| [`05-agentic-reference-design.md`](05-agentic-reference-design.md) | How an AI agent can carry out this approach safely, with people keeping the risk decisions) |
 | [`ownership-automation.svg`](ownership-automation.svg) | Architecture diagram reference |
 | [`application-inventory-template.md`](application-inventory-template.md) | Minimal application-to-owner inventory |
 | [`vulnerability-triage-record-template.md`](vulnerability-triage-record-template.md) | A record for a single triaged finding |
 
 ### Useful references
 
-If you want to go deeper on the ideas behind risk-based prioritization, these public resources are worth knowing and being referenced:
+If you want to go deeper on the ideas behind risk-based prioritization, these public resources are worth knowing:
 
+- **CISA BOD 26-04: Prioritizing Security Updates Based on Risk (Implementation Guidance)** — CISA's directive and guidance for prioritizing remediation by risk rather than severity alone. It is binding only on federal civilian agencies, but its approach is useful for any organization. (https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk)
 - **CISA Known Exploited Vulnerabilities (KEV) Catalog** — a running list of vulnerabilities known to be exploited in the wild; a strong signal for prioritization. (https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - **NIST Cybersecurity Framework 2.0** — asset inventory (ID.AM), risk assessment (ID.RA), and roles/accountability (GV.RR). (https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
-
-(These are background references, not requirements — the approach works with whatever standards and tools your organization already follows.)
+- **FIRST Exploit Prediction Scoring System (EPSS)** — an estimate of how likely a vulnerability is to be exploited in the near term; an input to weigh alongside exposure and impact. (https://www.first.org/epss/)
+(These are background references — the approach can work with standards and tools your organization already follows.)
 
 ## Contributing
 
-Issues and pull requests are welcome. If you adapt this approach in your organization and learn something worth sharing, contributions that improve the general method (without exposing any organization's internal specifics) are appreciated.
+Issues and pull requests are welcome. If you adapt this approach in your organization and learn something worth sharing, contributions that improve this general approach are appreciated.
 
 ## License
 
@@ -62,4 +63,4 @@ Released under the MIT License — see [`LICENSE`](LICENSE). Use, adapt, and red
 
 Chingunjav (CJ) Gankhuu — Information Security Engineer working in application security and vulnerability management. This guidance is shared as an individual professional contribution to the field — not associated with or endorsed by any employer.
 
-If you find this project helpful, please consider giving it a ⭐ and share with others!
+If you find this project helpful, please consider giving it a ⭐ and share it others!
