@@ -35,7 +35,7 @@ The approach can be applied at two points in the software lifecycle: before rele
 | [`01-prioritization-rubric.md`](01-prioritization-rubric.md) | Risk-based prioritization decision guide (adapt to your own risk factors and thresholds) |
 | [`02-ownership-mapping.md`](02-ownership-mapping.md) | Process for connecting vulnerabilities to accountable owners (adapt to your org structure) |
 | [`03-remediation-workflow.md`](03-remediation-workflow.md) | Assigning, tracking, and closing findings (wire to your existing tools) |
-| [`04-pre-deployment-review-checklist.md`](04-pre-deployment-review-checklist.md) | A pre-release application-security review checklist (fold into your pre-release) |
+| [`04-pre-deployment-review-checklist.md`](04-pre-deployment-review-checklist.md) | A pre-release application-security review checklist (fold into your pre-release review) |
 | [`05-agentic-reference-design.md`](05-agentic-reference-design.md) | How an AI agent can carry out this approach safely, with people keeping the risk decisions) |
 | [`ownership-automation.svg`](ownership-automation.svg) | Architecture diagram reference |
 | [`application-inventory-template.md`](application-inventory-template.md) | Minimal application-to-owner inventory |
