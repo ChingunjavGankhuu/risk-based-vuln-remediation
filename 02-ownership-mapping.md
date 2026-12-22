@@ -14,8 +14,6 @@ A finding that no one owns doesn't get fixed. In my experience, the single bigge
 
 ## When ownership is unknown
 
-Not every finding maps cleanly when ownership isn't clear:
-
 - Escalate — ask your manager or team lead.
 - Investigate — look for the closest match, or find someone who can point you to whoever owns the affected system.
 - Follow the chain — often the fastest path is one person who knows who *actually* owns it.
@@ -35,7 +33,7 @@ Be honest that this is often a known pain point — inventories are rarely perfe
 
 ## Ownership without blame
 
-Routing a finding to a team means asking the team best placed to fix it, not assigning fault for the flaw. This follows the [blameless culture described in Google's SRE book](https://sre.google/sre-book/postmortem-culture/): when people fear blame, problems get hidden instead of fixed. (This is the feedback I received from one of the security practitioners I asked to review my project)
+Routing a finding to a team means asking the team best placed to fix it, not assigning fault for the flaw. This follows the [blameless culture described in Google's SRE book](https://sre.google/sre-book/postmortem-culture/): when people fear blame, problems get hidden instead of fixed. (This is the feedback I received from one of the security practitioners I asked to review my project.)
 
 - **Frame findings as work, not fault.** Describe what needs fixing and why it matters, not who introduced it.
 - **Fix the system when findings repeat.** If the same kind of weakness keeps appearing, or remediation keeps stalling, look for the process gap (unclear ownership records, missing tooling, a gap in pre-release review) rather than treating the team as the problem.
@@ -52,7 +50,7 @@ The main approach I developed to solve the ownership problem:
 - create an agentic workspace that maps ownership to each vulnerability for you
 - connect your ownership sources (such as a CMDB, an application inventory, and a team directory) to an AI agent approved by your organization
 - connect your scanning tools to the agent so it has the vulnerability details
-- gather and normalize the inputs, reconciling how each source names the same application, repository, or team directory
+- gather and normalize the inputs, reconciling how each source names the same application, repository, or team
 - have the agent resolve each finding to the affected component's owning team and point of contact
 - have a person approve each routing before it reaches another team, especially Tier C and unknown matches
 - keep the judgment (validation, prioritization, resolving disputes) with people, and let automation handle the mechanical matching and routing
@@ -71,7 +69,7 @@ Not every match is equally reliable. Resolve each finding against your sources i
 |---|---|---|---|
 | A | Authoritative, hand-confirmed ownership records | High | Owner set automatically; a person approves the draft |
 | B | Curated inventory and team maps | Medium | Owner set automatically; a person approves the draft |
-| C | AI-assisted inference | Lower | Flag route for human review |
+| C | AI-assisted inference | Lower | a person confirms the owner then approves the draft |
 | Unknown | No match | None | Route to the default holder for investigation |
 
 Automation should never guess an owner. A wrong route wastes a team's time and leaves the real owner unaware. Record the owner and the confidence tier in the [triage record](vulnerability-triage-record-template.md), so anyone reviewing the finding can see how reliable the match was.
@@ -80,5 +78,5 @@ Automation should never guess an owner. A wrong route wastes a team's time and l
 
 - **Orphaned findings** — the finding maps to no owner.
 - **Stale ownership** — the mapped team no longer owns the asset. 
-- **Shared components** — a vulnerable shared   library affects many applications. Who owns the fix?
+- **Shared components** — a vulnerable shared library affects many applications. Who owns the fix?
 - **Ambiguous boundaries** — two teams each think the other owns it.
