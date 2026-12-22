@@ -1,6 +1,6 @@
 # Pre-Deployment Application Security Review Checklist
 
-A generic checklist for reviewing an application or significant change before it reaches production, so avoidable weaknesses are caught while they are cheapest to fix. Adapt the items to your environment and treat this as a just starting point.
+A generic checklist for reviewing an application or significant change before it reaches production, so avoidable weaknesses are caught while they are cheapest to fix. Adapt the items to your environment and treat this as a starting point.
 
 This supports the prevention side of the approach and aligns with the NIST Secure Software Development Framework (SP 800-218), which emphasizes integrating security across the lifecycle and addressing root causes so weaknesses do not recur.
 
@@ -49,11 +49,15 @@ Gather enough context to make the review meaningful:
 
 ## After the review — outcomes
 
-- [ ] Findings recorded, each with a priority tier and owner (feed into `01` and `02`).
-- [ ] Follow-up items tracked to completion (`03`).
+- [ ] Findings recorded, each with a priority tier and owner (feed into [01](01-prioritization-rubric.md) and [02](02-ownership-mapping.md)).
+- [ ] Follow-up items tracked to completion ([03](03-remediation-workflow.md)).
 - [ ] Decisions and any accepted risks documented with rationale and a re-review date.
+
+## Keeping the checklist current
+
+When a serious vulnerability reaches production, or the same kind of finding keeps recurring, add or sharpen the checklist item that would have caught it. Review the checklist at least once a year so it reflects the weaknesses your teams actually see.
 
 ## Notes
 
-- Keep the review a **conversation**, not just a form because the valuable output is often the questions raised and the shared understanding created between security and the delivery team.
-- Right-size the depth to the application's importance and exposure; a high-importance internet-facing service warrants more scrutiny than a low-risk internal tool.
+- Keep the review a **conversation**, not just a form because the valuable output is often the questions raised and the shared understanding created between security and the developer/software team.
+- Right-size the depth to the application's importance and exposure; definitely a high-importance internet-facing service warrants more scrutiny than a low-risk internal tool.
