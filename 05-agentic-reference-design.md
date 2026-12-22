@@ -2,7 +2,7 @@
 
 *Status: draft v0.1. Feedback welcome through issues.*
 
-This document describes how an AI agent can carry out the risk-based remediation method in this repository: gathering evidence, proposing priorities, matching owners, and drafting triage records, while people keep the risk decisions. It is a reference design, not a product. Swap in your own tools, data sources, and model provider.
+This document describes how an AI agent can carry out the risk-based remediation approach in this repository: gathering evidence, proposing priorities, matching owners, and drafting triage records, while people keep the risk decisions. It is a reference design, not a product. Swap in your own tools, data sources, and model provider.
 
 ## Design principles
 
@@ -13,7 +13,7 @@ This document describes how an AI agent can carry out the risk-based remediation
 5. **Never guess an owner.** Low-confidence and unknown ownership matches are flagged for a person, as described in [`02-ownership-mapping.md`](02-ownership-mapping.md).
 6. **Everything is auditable.** Each run records what was gathered, from where, and why the agent proposed what it did.
 
-## How it fits the method
+## How it fits the approach
 
 | Question | What the agent does | What a person does |
 |---|---|---|
@@ -65,7 +65,7 @@ The scoring function is ordinary code, so the same inputs always give the same p
 
 | Action | Gate |
 |---|---|
-| Route a finding to a team | Person approves the draft |
+| Route a finding to a team | Person approves the draft (owner pre-filled automatically for Tier A and B) |
 | Assign an owner from Tier C or unknown | Person decides |
 | Override a priority | Person decides; reason logged |
 | Close a finding or accept risk | Person decides |
