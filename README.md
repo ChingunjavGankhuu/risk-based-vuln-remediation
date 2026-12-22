@@ -49,6 +49,7 @@ If you want to go deeper on the ideas behind risk-based prioritization, these pu
 - **CISA Known Exploited Vulnerabilities (KEV) Catalog** — a running list of vulnerabilities known to be exploited in the wild; a strong signal for prioritization. (https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - **NIST Cybersecurity Framework 2.0** — asset inventory (ID.AM), risk assessment (ID.RA), and roles/accountability (GV.RR). (https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
 - **FIRST Exploit Prediction Scoring System (EPSS)** — an estimate of how likely a vulnerability is to be exploited in the near term; an input to weigh alongside exposure and impact. (https://www.first.org/epss/)
+
 (These are background references — the approach can work with standards and tools your organization already follows.)
 
 ## Contributing
